@@ -8,3 +8,4 @@ C:\Users\LABORATORIO1-7\Desktop\EntornoVisual\Examen1ParcialEntornos\WindowsForm
 C:\Users\LABORATORIO1-7\Desktop\EntornoVisual\Examen1ParcialEntornos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
 C:\Users\LABORATORIO1-7\Desktop\EntornoVisual\Examen1ParcialEntornos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
 C:\Users\LABORATORIO1-7\Desktop\EntornoVisual\Examen1ParcialEntornos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+C:\Users\LABORATORIO1-7\Desktop\EntornoVisual\Examen1ParcialEntornos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.FrmResumen.resources
