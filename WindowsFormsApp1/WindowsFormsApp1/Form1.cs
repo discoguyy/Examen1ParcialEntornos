@@ -10,9 +10,9 @@ using System.Windows.Forms;
 
 namespace WindowsFormsApp1
 {
-    public partial class Form1 : Form
+    public partial class FrmSolicitud : Form
     {
-        public Form1()
+        public FrmSolicitud()
         {
             InitializeComponent();
         }
@@ -20,6 +20,14 @@ namespace WindowsFormsApp1
         private void comboBox1_SelectedIndexChanged(object sender, EventArgs e)
         {
 
+        }
+
+        private void btnCancelar_Click(object sender, EventArgs e)
+        {
+            txtNombre.Text = string.Empty;
+            txtDNI.Text = string.Empty;
+            txtTelefono.Text = string.Empty;
+            cmbTipovehiculo.Text = string.Empty;
         }
     }
 }
